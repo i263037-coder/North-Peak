@@ -5,7 +5,7 @@
 ## Theme & Purpose
 
 - **Theme:** Mountain, valley, alpine lake, and camping adventures across northern highland destinations (such as Hunza, Skardu, Swat, and Karakoram routes), styled with a shared alpine slate-teal (`#0d252e`, `#143642`), forest green (`#1b4332`), and warm amber (`#e07a2b`) palette.
-- **Purpose:** Help travelers explore scenic destinations through photo galleries and traveler reviews., prepare for expeditions with searchable FAQs, learn about the North Peak mission and guide team, and submit travel inquiries through a responsive, accessible front-end experience.
+- **Purpose:** Help travelers explore scenic destinations through photo galleries and traveler reviews, prepare for expeditions with searchable FAQs, learn about the North Peak mission and guide team, and submit travel inquiries through a responsive, accessible front-end experience.
 
 ---
 
